@@ -1,0 +1,35 @@
+[
+  {
+    "pubkey": "",
+    "name": "Template-Hermes",
+    "display_name": "Template-Hermes",
+    "persona_id": null,
+    "slug": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "runtime": "hermes",
+    "backend": { "type": "local" },
+    "auth_tag": null,
+    "relay_url": "",
+    "start_on_app_launch": false,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "pubkey": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "name": "Remote-Hermes",
+    "persona_id": "missing-definition-id",
+    "slug": "",
+    "runtime": "hermes",
+    "backend": {
+      "type": "provider",
+      "id": "remote-native-gateway",
+      "config": { "externally_managed": true, "transport": "native-gateway" }
+    },
+    "auth_tag": "[\"auth\",\"fixture-owner\",\"\",\"fixture-signature\"]",
+    "relay_url": "wss://relay.example.invalid",
+    "agent_command": "hermes-agent",
+    "start_on_app_launch": false,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  }
+]
+

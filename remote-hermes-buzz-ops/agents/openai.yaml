@@ -1,0 +1,5 @@
+interface:
+  display_name: "Remote Hermes Buzz Ops"
+  short_description: "Set up and repair remote Hermes agents in Buzz"
+  default_prompt: "Use $remote-hermes-buzz-ops to connect or repair a remote Hermes agent in Buzz."
+
